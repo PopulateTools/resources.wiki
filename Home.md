@@ -1,13 +1,14 @@
 ## Design
 
 ### Design resources
-
 - [Material design guidelines](https://material.io/guidelines)
-- [airbnb.design](https://airbnb.design)
+- [AirBnB.design](https://airbnb.design)
 - [GOV.uk](https://www.gov.uk/)
 - [GOV.uk service manual design](https://www.gov.uk/service-manual/design)
 - [GOV.uk design principles](https://www.gov.uk/design-principles)
 - [GOV.uk elements](https://govuk-elements.herokuapp.com/)
+- [Maki icons: Design guidelines](https://www.mapbox.com/maki-icons/guidelines)
+- [Mailchimp UX](https://ux.mailchimp.com/patterns)
 
 #### Data tables
 - [GOV.uk content design: tables](https://www.gov.uk/guidance/content-design/tables)
@@ -28,3 +29,11 @@
 #### Accessibility
 - [Dos and don'ts on designing for accessibility](https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/)
 - [Accesibility color contrast](https://material.io/guidelines/usability/accessibility.html#accessibility-color-contrast)
+
+#### Writing
+– [MailChimp Content Style Guide](http://styleguide.mailchimp.com)
+
+#### Icons
+
+- [Material icons](https://material.io/icons)
+- [Maki icons](https://www.mapbox.com/maki-icons)
