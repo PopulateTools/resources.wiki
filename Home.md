@@ -11,10 +11,10 @@
 
 #### Color
 
-- [material.io: color tool](https://material.io/color)
-- [material.io: color guidelines](https://material.io/guidelines/style/color.html)
-- [GOV.uk: colour](https://govuk-elements.herokuapp.com/colour/)
-- [Accesibility color contrast](https://material.io/guidelines/usability/accessibility.html#accessibility-color-contrast)
+- [Color Tool](https://material.io/color)
+- [Color guidelines](https://material.io/guidelines/style/color.html)
+- [GOV.uk elements: colour](https://govuk-elements.herokuapp.com/colour/)
+- [Accesibility: Color and contrast](https://material.io/guidelines/usability/accessibility.html#accessibility-color-contrast)
 
 #### Accessibility
 - [Dos and don'ts on designing for accessibility](https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/)
