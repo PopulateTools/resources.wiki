@@ -23,6 +23,7 @@
 - [Color guidelines](https://material.io/guidelines/style/color.html)
 - [GOV.uk elements: colour](https://govuk-elements.herokuapp.com/colour/)
 - [Accesibility: Color and contrast](https://material.io/guidelines/usability/accessibility.html#accessibility-color-contrast)
+- [ColorBrewer: Color Advice for Maps](http://colorbrewer2.org)
 
 #### Accessibility
 - [Dos and don'ts on designing for accessibility](https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/)
