@@ -4,7 +4,7 @@
 
 - [Material design guidelines](https://material.io/guidelines)
 - [airbnb.design](https://airbnb.design)
-- [https://www.gov.uk](https://www.gov.uk/)
+- [GOV.uk](https://www.gov.uk/)
 - [GOV.uk service manual design](https://www.gov.uk/service-manual/design)
 - [GOV.uk design principles](https://www.gov.uk/design-principles)
 - [GOV.uk elements](https://govuk-elements.herokuapp.com/)
