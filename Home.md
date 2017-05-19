@@ -31,7 +31,7 @@
 - [Accesibility color contrast](https://material.io/guidelines/usability/accessibility.html#accessibility-color-contrast)
 
 #### Writing
-– [MailChimp Content Style Guide](http://styleguide.mailchimp.com)
+- [MailChimp Content Style Guide](http://styleguide.mailchimp.com)
 
 #### Icons
 
