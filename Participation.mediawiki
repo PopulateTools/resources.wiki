@@ -1,24 +1,23 @@
-== Resources ==
-
-=== Classics === 
+== Theory ==
 
 * The Theory of Citizen Participation http://pages.uoregon.edu/rgp/PPPM613/class10theory.htm
 * A Ladder of Citizen Participation - Sherry R Arnstein https://lithgow-schmidt.dk/sherry-arnstein/ladder-of-citizen-participation.html
 
 
-=== Modern / Company guides === 
+== Modern / Company guides ==
 
 * The digital consultation playbook http://www.citizenspace.com/info/resources/delib_shared_assets/shared_documents/digital_consultation_playbook.pdf
 * http://blog.delib.net/three-useful-resources-for-creating-successful-consultations/
 
 
-=== Articles ===
+== Articles ==
 
 * Dialogue, discussion and debate in online public policy discussion forums http://www.bangthetable.com/dialogue-discussion-debate-in-online-public-policy-forums/
 * Examining citizen participation: theory and practice https://inlogov.com/2013/07/22/citizen-theory-practice/
+* A City from the Future: What if Seoul were organised like Enspiral? https://medium.com/enspiral-tales/a-city-from-the-future-what-if-seoul-were-organised-like-enspiral-79ce22406075
 
 
-=== Books / Guides === 
+== Books / Guides ==
 
 * https://es.slideshare.net/leivachile/manual-de-participacin-ciudadana
 * Manual de la OCDE sobre información, consulta y participación en la elaboración de políticas públicas http://www.upv.es/contenidos/CAMUNISO/info/U0534691.pdf
@@ -29,10 +28,18 @@
 * Loomio School https://www.loomio.school
 
 
-=== Participation types ===
+== Participation types ==
+
+* Deliberation types
+
+== Tools ==
+
+* Loomio
+* Consul
+* Decidim
 
 
-== Spain == 
+== Spain Laws == 
 
 === Constitución ===
 
